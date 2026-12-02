@@ -3,6 +3,7 @@
 // Структура — упрощённый паттерн 7-1: abstracts / base / layout / components / pages
 
 // base — сброс и типографика
+@use 'base/fonts';
 @use 'base/reset';
 @use 'base/typography';
 @use 'base/utilities';

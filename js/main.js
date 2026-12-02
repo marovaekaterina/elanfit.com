@@ -43,32 +43,14 @@ function initYear() {
   });
 }
 
-// --- Кнопка «Показать ещё» на странице тренеров ---
-// Скрытые карточки помечены атрибутом hidden. По клику показываем следующие 4.
-function initLoadMore() {
-  var button = document.querySelector('[data-load-more]');
-  var list = document.querySelector('[data-load-more-list]');
-  if (!button || !list) return;
 
-  var STEP = 4;
-
-  function hiddenItems() {
-    return list.querySelectorAll('[hidden]');
-  }
-
-  // если скрытых карточек нет, кнопка не нужна
-  if (!hiddenItems().length) button.hidden = true;
-
-  button.addEventListener('click', function () {
-    var items = hiddenItems();
-    for (var i = 0; i < Math.min(STEP, items.length); i++) {
-      items[i].hidden = false;
-    }
-    if (!hiddenItems().length) button.hidden = true;
-  });
-}
 
 // Для будущих новых функций
+
+// --- Сюда добавлять новые функции, например:
+// function initSlider() { ... }
+// function initModal() { ... }
+
 
 // --- Яндекс Карта ---
 function initMap() {
@@ -91,10 +73,6 @@ function initMap() {
     }));
   });
 }
-
-// --- Сюда добавляй новые функции, например:
-// function initSlider() { ... }
-// function initModal() { ... }
 
 function init() {
   initYear();

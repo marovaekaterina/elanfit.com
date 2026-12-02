@@ -3,17 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакты — Elanfit</title>
-  <meta name="description" content="Elanfit — фитнес-клуб: групповые и персональные тренировки. Запись занимает полминуты.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Контакты</title>
+  <meta name="description" content="Elanfit: Групповые и персональные тренировки. Запись занимает полминуты.">
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
   <header class="header">
     <div class="container header__inner">
-      <a class="header__logo" href="index.html" aria-label="Elanfit — на главную">
+      <a class="header__logo" href="index.html" aria-label="На главную">
         <img src="img/logo.svg" alt="Elanfit" width="74" height="54">
       </a>
       <nav class="header__nav" aria-label="Основное меню">
@@ -62,9 +59,7 @@
           </a></li>
         </ul>
         </div>
-        <div class="contacts__map" data-map data-address="г. Владимир, ул. Кирова, 27/2">
-          <!-- Запасная картинка: покажется, пока карта грузится или если API недоступен -->
-          <img src="img/map.jpg" alt="Карта: г. Владимир, ул. Кирова, 27/2">
+        <div class="contacts__map" id="map"></div>
         </div>
       </div>
     </div>
@@ -72,7 +67,7 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <a class="footer__logo" href="index.html" aria-label="Elanfit — на главную">
+      <a class="footer__logo" href="index.html" aria-label="На главную">
         <img src="img/logo-wordmark.svg" alt="Elanfit" width="114" height="32">
       </a>
       <nav class="footer__nav" aria-label="Меню в подвале">
@@ -85,6 +80,7 @@
     </div>
   </footer>
 
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=0418f343-ed1e-4ade-830c-8d56a10db0cc&lang=ru_RU"></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
