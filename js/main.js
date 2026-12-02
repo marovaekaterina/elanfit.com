@@ -37,48 +37,59 @@ function initLoadMore() {
   });
 }
 
-// --- Яндекс Карта (JS API) ---
-// 1. Вставь свой ключ ниже (кабинет разработчика → ключ «JavaScript API и HTTP Геокодер»).
-// 2. На странице должен быть блок <div data-map data-address="Город, улица, дом">.
-// API подключается только на тех страницах, где такой блок есть.
-var YANDEX_MAPS_KEY = 'ВАШ_API_КЛЮЧ';
+function initYear() {
+  document.querySelectorAll('[data-year]').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+}
 
+// --- Кнопка «Показать ещё» на странице тренеров ---
+// Скрытые карточки помечены атрибутом hidden. По клику показываем следующие 4.
+function initLoadMore() {
+  var button = document.querySelector('[data-load-more]');
+  var list = document.querySelector('[data-load-more-list]');
+  if (!button || !list) return;
+
+  var STEP = 4;
+
+  function hiddenItems() {
+    return list.querySelectorAll('[hidden]');
+  }
+
+  // если скрытых карточек нет, кнопка не нужна
+  if (!hiddenItems().length) button.hidden = true;
+
+  button.addEventListener('click', function () {
+    var items = hiddenItems();
+    for (var i = 0; i < Math.min(STEP, items.length); i++) {
+      items[i].hidden = false;
+    }
+    if (!hiddenItems().length) button.hidden = true;
+  });
+}
+
+// Для будущих новых функций
+
+// --- Яндекс Карта ---
 function initMap() {
-  var el = document.querySelector('[data-map]');
-  if (!el) return;
+  var mapEl = document.getElementById('map');
+  if (!mapEl || typeof ymaps === 'undefined') return; // нет блока или API не загрузился
 
-  var address = el.getAttribute('data-address') || '';
-  var defaultCenter = [56.129, 40.407]; // запасной центр — Владимир
+  ymaps.ready(function () {
+    var coords = [56.142135, 40.402610]; // КООРДИНАТЫ потом менять здесь!!!!Ё!!!
 
-  var script = document.createElement('script');
-  script.src = 'https://api-maps.yandex.ru/2.1/?apikey=' + YANDEX_MAPS_KEY + '&lang=ru_RU';
-
-  script.onload = function () {
-    if (typeof ymaps === 'undefined') return;
-
-    ymaps.ready(function () {
-      el.innerHTML = ''; // убираем запасную картинку
-
-      var map = new ymaps.Map(el, {
-        center: defaultCenter,
-        zoom: 16,
-        controls: ['zoomControl']
-      });
-      map.behaviors.disable('scrollZoom'); // колесо мыши прокручивает страницу, а не карту
-
-      // По адресу находим координаты и ставим метку
-      ymaps.geocode(address, { results: 1 }).then(function (res) {
-        var found = res.geoObjects.get(0);
-        if (!found) return;
-        var coords = found.geometry.getCoordinates();
-        map.setCenter(coords);
-        map.geoObjects.add(new ymaps.Placemark(coords, { balloonContent: address }));
-      });
+    var map = new ymaps.Map('map', {
+      center: coords,
+      zoom: 16,
+      controls: ['zoomControl']
     });
-  };
 
-  // если API не загрузился — остаётся запасная картинка
-  document.head.appendChild(script);
+    map.behaviors.disable('scrollZoom'); // колесо мыши не масштабирует карту
+
+    map.geoObjects.add(new ymaps.Placemark(coords, {
+      balloonContent: 'г. Владимир, ул. Кирова, 27/2'
+    }));
+  });
 }
 
 // --- Сюда добавляй новые функции, например:
