@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as *;
+
+// base/_typography.scss — шрифт, цвет и фон страницы
+body {
+  font-family: $font-main;
+  font-size: $fs-body;
+  line-height: $lh-base;
+  color: $color-text;
+  background: $color-bg;
+  -webkit-font-smoothing: antialiased;
+}

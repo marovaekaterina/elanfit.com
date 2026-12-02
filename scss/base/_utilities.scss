@@ -1,0 +1,31 @@
+@use '../abstracts/mixins' as *;
+
+// base/_utilities.scss — маленькие вспомогательные классы
+
+// Показать только на телефоне
+.u-mobile {
+  display: inline;
+
+  @include respond(sm) {
+    display: none;
+  }
+}
+
+// Показать только на планшете и десктопе
+.u-desktop {
+  display: none;
+
+  @include respond(sm) {
+    display: inline;
+  }
+}
+
+// Видимо только скринридерам
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

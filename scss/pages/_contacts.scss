@@ -1,0 +1,96 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// pages/_contacts.scss — тёмная карточка с контактами + карта
+.contacts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+
+  @include respond(sm) {
+    gap: $grid-gap;
+  }
+
+  @include respond(md) {
+    grid-template-columns: 411fr 845fr;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px;
+    border-radius: $radius-md;
+    background: $color-card-dark;
+    color: $color-white;
+
+    @include respond(sm) {
+      min-height: 368px;
+      padding: 40px;
+      border-radius: $radius-lg;
+    }
+  }
+
+  &__item + &__item {
+    margin-top: 21px;
+  }
+
+  &__label {
+    font-size: $fs-small;
+    line-height: $lh-20;
+    color: $color-on-dark-muted;
+  }
+
+  &__value {
+    display: block;
+    margin-top: 4px;
+    font-size: $fs-lead;
+    line-height: $lh-28;
+    font-weight: $fw-medium;
+
+    @include respond(sm) {
+      font-size: $fs-h6;
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: 18px;
+    margin-top: 32px;
+
+    a {
+      display: block;
+      width: 24px;
+      height: 24px;
+      transition: opacity 0.2s;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__map {
+    display: block;
+    min-height: 280px;
+    border-radius: $radius-md;
+    overflow: hidden;
+
+    @include respond(sm) {
+      min-height: 368px;
+      border-radius: $radius-lg;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+    }
+  }
+}

@@ -1,0 +1,109 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// components/_coach.scss
+
+// ---------- Сетка тренеров ----------
+// Телефон и планшет: 2 колонки · десктоп: 4 колонки
+.coaches {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 16px;
+
+  @include respond(sm) {
+    gap: 40px $grid-gap;
+  }
+
+  @include respond(md) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+// ---------- Карточка тренера ----------
+.coach {
+  a {
+    display: block;
+  }
+
+  // Фото. Пока настоящих фото нет — фон-заглушка из градиентов.
+  // Чтобы вставить фото: <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия">
+  &__photo {
+    position: relative;
+    aspect-ratio: 171 / 247;
+    border-radius: 28px;
+    overflow: hidden;
+
+    @include respond(sm) {
+      aspect-ratio: 302 / 440;
+      border-radius: $radius-md;
+    }
+  }
+
+  &__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  // тёмная заглушка с красным пятном
+  &__photo--glow {
+    @include glow(70%, 37%, 46%, 32%);
+  }
+
+  // светлая заглушка: размытый силуэт
+  &__photo--light {
+    background:
+      radial-gradient(ellipse 34% 30% at 50% 66%, rgba(45, 28, 34, 0.58) 0%, rgba(45, 28, 34, 0) 100%),
+      radial-gradient(ellipse 45% 30% at 54% 36%, rgba(200, 110, 122, 0.65) 0%, rgba(200, 110, 122, 0) 100%),
+      radial-gradient(ellipse 60% 42% at 50% 78%, rgba(95, 100, 116, 0.7) 0%, rgba(95, 100, 116, 0) 100%),
+      linear-gradient(180deg, $color-photo-top 0%, $color-photo-mid 50%, $color-photo-bottom 100%);
+  }
+
+  &__info {
+    padding: 16px 4px 0;
+
+    @include respond(sm) {
+      padding-top: 14px;
+    }
+  }
+
+  &__name {
+    font-size: $fs-body;
+    line-height: $lh-24;
+    font-weight: $fw-medium;
+
+    @include respond(sm) {
+      font-size: $fs-h6;
+      line-height: $lh-28;
+    }
+  }
+
+  &__role {
+    margin-top: 4px;
+    font-size: $fs-small;
+    line-height: $lh-20;
+    color: $color-muted;
+  }
+
+  // Не переносить внутри фразы
+  .nowrap {
+    white-space: nowrap;
+  }
+}
+
+// Кнопка «Показать ещё»
+.load-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+
+  @include respond(sm) {
+    margin-top: 56px;
+  }
+
+  .btn {
+    height: 55px; // как в макете
+  }
+}

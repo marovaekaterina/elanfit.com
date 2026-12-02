@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тренеры — Elanfit</title>
+  <meta name="description" content="Elanfit — фитнес-клуб: групповые и персональные тренировки. Запись занимает полминуты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Elanfit — на главную">
+        <img src="img/logo.svg" alt="Elanfit" width="74" height="54">
+      </a>
+      <nav class="header__nav" aria-label="Основное меню">
+          <a class="header__link" href="trainings.html">Тренировки</a>
+          <a class="header__link is-active" href="coaches.html">Тренеры</a>
+          <a class="header__link" href="about.html">О клубе</a>
+          <a class="header__link" href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--outline" href="#">Войти</a>
+        <a class="btn btn--accent" href="#">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <h1 class="page-head__title">Тренеры</h1>
+        <p class="page-head__text">Команда, которая ведёт к результату.<br>От первой тренировки и до цели.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filters__btn filters__btn--wide" type="button">Все тренеры <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="filters__btn filters__btn--grow" type="button">Специализация <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="filters__btn filters__btn--fixed" type="button">Пол <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+
+      <ul class="coaches" data-load-more-list>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--glow">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Силовые <span class="nowrap">и функциональные</span></p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Бокс</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Бег и кардио</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Персональные тренировки</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--glow">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Силовые <span class="nowrap">и функциональные</span></p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Бокс</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Бег и кардио</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach">
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Персональные тренировки</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach" hidden>
+          <a href="#">
+            <div class="coach__photo coach__photo--glow">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Силовые <span class="nowrap">и функциональные</span></p>
+            </div>
+          </a>
+        </li>
+        <li class="coach" hidden>
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Бокс</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach" hidden>
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Бег и кардио</p>
+            </div>
+          </a>
+        </li>
+        <li class="coach" hidden>
+          <a href="#">
+            <div class="coach__photo coach__photo--light">
+              <!-- <img class="coach__img" src="img/coach-1.jpg" alt="Имя Фамилия"> -->
+            </div>
+            <div class="coach__info">
+              <h3 class="coach__name">Имя Фамилия</h3>
+              <p class="coach__role">Персональные тренировки</p>
+            </div>
+          </a>
+        </li>
+      </ul>
+
+      <div class="load-more">
+        <button class="btn btn--outline btn--lg btn--block-mobile" type="button" data-load-more>Показать ещё</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="footer__logo" href="index.html" aria-label="Elanfit — на главную">
+        <img src="img/logo-wordmark.svg" alt="Elanfit" width="114" height="32">
+      </a>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <a class="footer__link" href="trainings.html">Тренировки</a>
+        <a class="footer__link" href="coaches.html">Тренеры</a>
+        <a class="footer__link" href="about.html">О клубе</a>
+        <a class="footer__link" href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© <span data-year>2026</span> Elanfit. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// layout/_container.scss — контейнер и отступы страниц
+
+// Контейнер: 1280px контента при ширине экрана 1440px
+.container {
+  width: 100%;
+  max-width: $container-max;
+  margin-inline: auto;
+  padding-inline: $gutter-mobile;
+
+  @include respond(sm) {
+    padding-inline: $gutter-tablet;
+  }
+
+  @include respond(lg) {
+    padding-inline: $gutter-desktop;
+  }
+}
+
+// Основной блок внутренних страниц
+.page {
+  padding-top: 32px;
+  padding-bottom: 32px;
+
+  @include respond(sm) {
+    padding-bottom: $section-space;
+  }
+
+  @include respond(md) {
+    padding-top: $section-space;
+  }
+
+  // Страница «О клубе»: в макете отступы чуть другие
+  &--about {
+    @include respond(md) {
+      padding-top: 60px;
+      padding-bottom: 69px;
+    }
+  }
+}
+
+// Секция на главной
+.section {
+  padding-block: $section-space-mobile;
+
+  @include respond(md) {
+    padding-block: $section-space;
+  }
+}

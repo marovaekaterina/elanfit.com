@@ -1,0 +1,28 @@
+@use 'sass:map';
+@use 'variables' as *;
+
+// ----- Адаптив (mobile-first) -----
+// Использование:  @include respond(md) { ... }
+// Блок внутри подставляется в @media (min-width: ...) — вместо @content.
+@mixin respond($size) {
+  $w: map.get($bp, $size);
+
+  @media (min-width: $w) {
+    @content;
+  }
+}
+
+// ----- Тёмный фон с красным свечением (карточки, блок «О клубе») -----
+// $x, $y   — центр свечения внутри карточки
+// $rx, $ry — размер свечения
+@mixin glow($x: 70%, $y: 39%, $rx: 45%, $ry: 55%) {
+  background:
+    radial-gradient(
+      ellipse $rx $ry at $x $y,
+      $color-glow 0%,
+      rgba($color-glow, 0.78) 30%,
+      rgba($color-glow, 0.35) 65%,
+      rgba($color-glow, 0) 100%
+    ),
+    $dark-gradient;
+}

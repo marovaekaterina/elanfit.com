@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Elanfit</title>
+  <meta name="description" content="Elanfit — фитнес-клуб: групповые и персональные тренировки. Запись занимает полминуты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Elanfit — на главную">
+        <img src="img/logo.svg" alt="Elanfit" width="74" height="54">
+      </a>
+      <nav class="header__nav" aria-label="Основное меню">
+          <a class="header__link" href="trainings.html">Тренировки</a>
+          <a class="header__link" href="coaches.html">Тренеры</a>
+          <a class="header__link" href="about.html">О клубе</a>
+          <a class="header__link is-active" href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--outline" href="#">Войти</a>
+        <a class="btn btn--accent" href="#">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <h1 class="page-head__title">Контакты</h1>
+      </div>
+      <div class="contacts">
+        <div class="contacts__card">
+          <div>
+            <div class="contacts__item">
+              <p class="contacts__label">Адрес</p>
+              <p class="contacts__value">г. Владимир, ул. Кирова, 27/2</p>
+            </div>
+            <div class="contacts__item">
+              <p class="contacts__label">Телефон</p>
+              <a class="contacts__value" href="tel:+77771116767">+7 (777) 111-67-67</a>
+            </div>
+            <div class="contacts__item">
+              <p class="contacts__label">Часы работы</p>
+              <p class="contacts__value">Пн-Вс, 8:00-22:00</p>
+            </div>
+          </div>
+          <ul class="contacts__social">
+          <li><a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="#fff"/></svg>
+          </a></li>
+          <li><a href="#" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M5.6 11.9l11.2-4.4c.5-.2 1 .1.8.9l-1.9 9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.4c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.4-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.2-.9z" fill="#232323"/></svg>
+          </a></li>
+          <li><a href="#" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#fff"/><path d="M12.8 16.5c-4.2 0-6.6-2.9-6.7-7.7h2.1c.1 3.5 1.6 5 2.8 5.3V8.8h2v3c1.2-.1 2.4-1.5 2.8-3h2c-.3 1.9-1.7 3.3-2.7 3.9 1 .5 2.5 1.700 3.100 3.800h-2.200c-.5-1.500-1.700-2.600-3-2.800v2.800z" fill="#232323"/></svg>
+          </a></li>
+        </ul>
+        </div>
+        <div class="contacts__map" data-map data-address="г. Владимир, ул. Кирова, 27/2">
+          <!-- Запасная картинка: покажется, пока карта грузится или если API недоступен -->
+          <img src="img/map.jpg" alt="Карта: г. Владимир, ул. Кирова, 27/2">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="footer__logo" href="index.html" aria-label="Elanfit — на главную">
+        <img src="img/logo-wordmark.svg" alt="Elanfit" width="114" height="32">
+      </a>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <a class="footer__link" href="trainings.html">Тренировки</a>
+        <a class="footer__link" href="coaches.html">Тренеры</a>
+        <a class="footer__link" href="about.html">О клубе</a>
+        <a class="footer__link" href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© <span data-year>2026</span> Elanfit. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

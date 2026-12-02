@@ -1,0 +1,65 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// components/_button.scss
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: $btn-height;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: $radius-pill;
+  font-size: $fs-nav;
+  font-weight: $fw-medium;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+
+  // Крупная кнопка (герой, «Показать ещё»)
+  &--lg {
+    height: $btn-height-lg;
+    padding: 0 30px;
+    font-size: $fs-body;
+  }
+
+  // Заливка тёмная
+  &--dark {
+    background: $color-text;
+    color: $color-white;
+
+    &:hover {
+      background: $color-black;
+    }
+  }
+
+  // Обводка
+  &--outline {
+    border-color: $color-text;
+
+    &:hover {
+      background: $color-text;
+      color: $color-white;
+    }
+  }
+
+  // Красная
+  &--accent {
+    background: $color-accent;
+    color: $color-white;
+
+    &:hover {
+      background: $color-accent-dark;
+    }
+  }
+
+  // На телефоне — на всю ширину, дальше по размеру текста
+  &--block-mobile {
+    width: 100%;
+
+    @include respond(sm) {
+      width: auto;
+    }
+  }
+}

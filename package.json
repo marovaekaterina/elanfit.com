@@ -1,0 +1,13 @@
+{
+  "name": "elanfit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ФИТНЕС_клуб",
+  "scripts": {
+    "css": "sass --watch scss/main.scss css/main.css",
+    "build": "sass scss/main.scss css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}

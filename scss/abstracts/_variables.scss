@@ -1,0 +1,97 @@
+// --- Цвета ---
+$color-bg: #f4f5f8;          // фон страницы
+$color-text: #232323;        // основной текст, тёмные кнопки
+$color-muted: #777a82;       // второстепенный серый текст
+$color-line: #e7e5e5;        // тонкие линии, фон серой карточки статистики
+$color-accent: #d4141a;      // красный: «Записаться», активный пункт меню
+$color-accent-dark: #b50f15; // красный при наведении
+$color-white: #ffffff;
+$color-black: #000000;
+$color-card-light: #fcfcfc;  // светлые карточки
+$color-card-dark: #232323;   // тёмные карточки
+$color-on-dark: rgba(255, 255, 255, 0.85);       // текст на тёмном
+$color-on-dark-muted: rgba(255, 255, 255, 0.6);  // подписи на тёмном
+
+// Тёмный градиент карточек и красное свечение поверх него
+$color-glow: #9c1a20;
+$color-dark-top: #393c44;
+$color-dark-mid: #22242a;
+$color-dark-bottom: #0a0a0d;
+$dark-gradient: linear-gradient(180deg, $color-dark-top 0%, $color-dark-mid 50%, $color-dark-bottom 100%);
+
+// Заглушки фото тренеров (пока нет настоящих фотографий)
+$color-photo-top: #edeff4;
+$color-photo-mid: #d5d8e1;
+$color-photo-bottom: #bfc3d0;
+
+// --- Шрифт ---
+// В макете гротеск, похожий на Onest. Если в Figma другой шрифт
+// (смотри в Dev Mode) — поменяй название здесь и ссылку в <head>.
+$font-main: 'Onest', 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+
+// Размеры шрифта: заголовки и текст
+$fs-hero: 80px;          // главный заголовок (десктоп)
+$fs-hero-tablet: 56px;
+$fs-hero-mobile: 48px;
+$fs-h2: 48px;            // заголовки разделов и страниц
+$fs-h3: 36px;            // заголовки карточек, цифры на мобильном
+$fs-h4: 32px;
+$fs-h5: 28px;
+$fs-h6: 20px;
+$fs-lead: 18px;
+$fs-body: 16px;          // основной текст
+$fs-nav: 15px;           // меню на узких экранах
+$fs-small: 14px;         // подписи, меню
+
+// Жирность шрифта
+$fw-regular: 400;
+$fw-medium: 500;
+
+// Межстрочные интервалы
+$lh-base: 1.4;           // основной текст
+$lh-heading: 1.1;        // крупные заголовки
+$lh-20: 20px;
+$lh-24: 24px;
+$lh-28: 28px;
+$lh-34: 34px;
+$lh-40: 40px;
+$lh-41: 41px;
+$lh-44: 44px;
+$lh-51: 51px;
+$lh-64: 64px;
+$lh-80: 80px;
+
+// --- Брейкпоинты ---
+// Карта для миксина respond($size). Подход mobile-first:
+// стили без медиазапроса — для телефона, дальше расширяем через min-width.
+$bp: (
+  xs: 360px,
+  sm: 640px,   // планшет
+  md: 900px,   // десктопная раскладка
+  lg: 1100px   // широкие экраны
+);
+
+// --- Сетка и отступы ---
+$container-max: 1440px;
+$gutter-mobile: 16px;
+$gutter-tablet: 40px;
+$gutter-desktop: 80px;
+$grid-gap: 24px;
+$header-height: 80px;
+$section-space: 64px;
+$section-space-mobile: 32px;
+
+// --- Скругления ---
+$radius-lg: 40px;
+$radius-md: 32px;
+$radius-pill: 999px;
+
+// --- Размеры элементов ---
+$btn-height: 42px;
+$btn-height-lg: 56px;
+$hero-height: 900px;
+$hero-media-height-mobile: 300px;
+$card-height-lg: 420px;      // первая строка карточек направлений (десктоп)
+$card-height-md: 340px;      // вторая строка (десктоп)
+$card-height-tablet: 320px;
+$card-height-mobile: 248px;
