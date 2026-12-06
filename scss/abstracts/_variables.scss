@@ -1,35 +1,33 @@
-// --- Цвета ---
-$color-bg: #f4f5f8;          // фон страницы
+// Цвета
+$color-bg: #F4F5F8;          // фон страницы
 $color-text: #232323;        // основной текст, тёмные кнопки
-$color-muted: #777a82;       // второстепенный серый текст
-$color-line: #e7e5e5;        // тонкие линии, фон серой карточки статистики
-$color-accent: #d4141a;      // красный: «Записаться», активный пункт меню
-$color-accent-dark: #b50f15; // красный при наведении
-$color-white: #ffffff;
+$color-muted: #6E7174;       // второстепенный текстт
+$color-line: #E7E5E5;        // тонкие линии
+$color-accent: #D4141A;      // красный: «Записаться», активный пункт меню
+$color-accent-dark: #B80F15; // красный при наведении
+$color-white: #FFFFFF;
 $color-black: #000000;
 $color-card-light: #fcfcfc;  // светлые карточки
 $color-card-dark: #232323;   // тёмные карточки
-$color-on-dark: rgba(255, 255, 255, 0.85);       // текст на тёмном
-$color-on-dark-muted: rgba(255, 255, 255, 0.6);  // подписи на тёмном
+$color-on-dark: #FCFCFC;       // текст на тёмном
+$color-on-dark-muted: #D5D8E0;  // подписи на тёмном
 
-// Тёмный градиент карточек и красное свечение поверх него
-$color-glow: #9c1a20;
+// тёмный градиент карточек и красное свечение поверх него
+$color-glow: #D4141A;
 $color-dark-top: #393c44;
 $color-dark-mid: #22242a;
 $color-dark-bottom: #0a0a0d;
 $dark-gradient: linear-gradient(180deg, $color-dark-top 0%, $color-dark-mid 50%, $color-dark-bottom 100%);
 
-// Заглушки фото тренеров (пока нет настоящих фотографий)
+// Заглушки фото тренеров
 $color-photo-top: #edeff4;
 $color-photo-mid: #d5d8e1;
 $color-photo-bottom: #bfc3d0;
 
-// --- Шрифт ---
-// В макете гротеск, похожий на Onest. Если в Figma другой шрифт
-// (смотри в Dev Mode) — поменяй название здесь и ссылку в <head>.
+// Шрифт
 $font-main: 'SuisseIntl', 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
 
-// Размеры шрифта: заголовки и текст
+// Размеры шрифта
 $fs-hero: 80px;          // главный заголовок (десктоп)
 $fs-hero-tablet: 56px;
 $fs-hero-mobile: 48px;
@@ -61,9 +59,9 @@ $lh-51: 51px;
 $lh-64: 64px;
 $lh-80: 80px;
 
-// --- Брейкпоинты ---
-// Карта для миксина respond($size). Подход mobile-first:
-// стили без медиазапроса — для телефона, дальше расширяем через min-width.
+// Брейкпоинты
+// Карта для миксина respond($size)
+// стили для телефона
 $bp: (
   xs: 360px,
   sm: 640px,   // планшет
@@ -71,7 +69,7 @@ $bp: (
   lg: 1100px   // широкие экраны
 );
 
-// --- Сетка и отступы ---
+// Сетка и отступы
 $container-max: 1440px;
 $gutter-mobile: 16px;
 $gutter-tablet: 40px;
@@ -81,12 +79,12 @@ $header-height: 80px;
 $section-space: 64px;
 $section-space-mobile: 32px;
 
-// --- Скругления ---
+// Скругления
 $radius-lg: 40px;
 $radius-md: 32px;
 $radius-pill: 999px;
 
-// --- Размеры элементов ---
+// Размеры элементов
 $btn-height: 42px;
 $btn-height-lg: 56px;
 $hero-height: 900px;
