@@ -17,7 +17,7 @@
   white-space: nowrap;
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 
-  // Крупная кнопка (герой, «Показать ещё»)
+  // Крупная кнопка («Показать ещё»)
   &--lg {
     height: $btn-height-lg;
     padding: 0 30px;
@@ -54,7 +54,7 @@
     }
   }
 
-  // На телефоне — на всю ширину, дальше по размеру текста
+  // На телефоне
   &--block-mobile {
     width: 100%;
 

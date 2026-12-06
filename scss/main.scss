@@ -1,26 +1,22 @@
-// Точка входа: здесь только подключение файлов (@use).
-// Компилируется в css/main.css
-// Структура — упрощённый паттерн 7-1: abstracts / base / layout / components / pages
-
-// base — сброс и типографика
+// base - сброс и типографика
 @use 'base/fonts';
 @use 'base/reset';
 @use 'base/typography';
 @use 'base/utilities';
 
-// layout — каркас страниц
+// layout - каркас страниц
 @use 'layout/container';
 @use 'layout/header';
 @use 'layout/footer';
 
-// components — переиспользуемые блоки
+// components - переиспользуемые блоки
 @use 'components/button';
 @use 'components/page-head';
 @use 'components/training-card';
 @use 'components/filters';
 @use 'components/coach';
 
-// pages — стили конкретных страниц
+// pages - стили конкретных страниц
 @use 'pages/home';
 @use 'pages/about';
 @use 'pages/contacts';

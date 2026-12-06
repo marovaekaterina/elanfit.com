@@ -64,7 +64,7 @@ body {
   font-size: 16px;
   line-height: 1.4;
   color: #232323;
-  background: #f4f5f8;
+  background: #F4F5F8;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -205,7 +205,7 @@ body {
   }
 }
 .header__link:hover, .header__link.is-active {
-  color: #d4141a;
+  color: #D4141A;
 }
 .header__actions {
   display: flex;
@@ -229,7 +229,7 @@ body {
 }
 
 .footer {
-  border-top: 1px solid #e7e5e5;
+  border-top: 1px solid #E7E5E5;
 }
 .footer__inner {
   display: flex;
@@ -273,11 +273,11 @@ body {
   }
 }
 .footer__link:hover {
-  color: #d4141a;
+  color: #D4141A;
 }
 .footer__copy {
   font-size: 14px;
-  color: #777a82;
+  color: #6E7174;
 }
 
 .btn {
@@ -302,7 +302,7 @@ body {
 }
 .btn--dark {
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 .btn--dark:hover {
   background: #000000;
@@ -312,14 +312,14 @@ body {
 }
 .btn--outline:hover {
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 .btn--accent {
-  background: #d4141a;
-  color: #ffffff;
+  background: #D4141A;
+  color: #FFFFFF;
 }
 .btn--accent:hover {
-  background: #b50f15;
+  background: #B80F15;
 }
 .btn--block-mobile {
   width: 100%;
@@ -367,7 +367,7 @@ body {
   max-width: 380px;
   font-size: 16px;
   line-height: 24px;
-  color: #777a82;
+  color: #6E7174;
 }
 
 .trainings {
@@ -471,35 +471,35 @@ body {
   transform: translate(2px, -2px);
 }
 .tcard--glow {
-  background: radial-gradient(ellipse 40% 46% at 70% 39%, #9c1a20 0%, rgba(156, 26, 32, 0.78) 30%, rgba(156, 26, 32, 0.35) 65%, rgba(156, 26, 32, 0) 100%), linear-gradient(180deg, #393c44 0%, #22242a 50%, #0a0a0d 100%);
-  color: #ffffff;
+  background: radial-gradient(ellipse 40% 46% at 70% 39%, #D4141A 0%, rgba(212, 20, 26, 0.78) 30%, rgba(212, 20, 26, 0.35) 65%, rgba(212, 20, 26, 0) 100%), linear-gradient(180deg, #393c44 0%, #22242a 50%, #0a0a0d 100%);
+  color: #FFFFFF;
 }
 .tcard--glow .tcard__text {
-  color: rgba(255, 255, 255, 0.85);
+  color: #FCFCFC;
 }
 .tcard--glow .tcard__arrow {
-  background: #ffffff;
+  background: #FFFFFF;
   color: #232323;
 }
 .tcard--light {
   background: #fcfcfc;
 }
 .tcard--light .tcard__text {
-  color: #777a82;
+  color: #6E7174;
 }
 .tcard--light .tcard__arrow {
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 .tcard--dark {
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 .tcard--dark .tcard__text {
-  color: rgba(255, 255, 255, 0.85);
+  color: #FCFCFC;
 }
 .tcard--dark .tcard__arrow {
-  background: #ffffff;
+  background: #FFFFFF;
   color: #232323;
 }
 
@@ -530,7 +530,7 @@ body {
 }
 .filters__btn:hover {
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 .filters__btn svg {
   width: 20px;
@@ -602,7 +602,7 @@ body {
   object-fit: cover;
 }
 .coach__photo--glow {
-  background: radial-gradient(ellipse 46% 32% at 70% 37%, #9c1a20 0%, rgba(156, 26, 32, 0.78) 30%, rgba(156, 26, 32, 0.35) 65%, rgba(156, 26, 32, 0) 100%), linear-gradient(180deg, #393c44 0%, #22242a 50%, #0a0a0d 100%);
+  background: radial-gradient(ellipse 46% 32% at 70% 37%, #D4141A 0%, rgba(212, 20, 26, 0.78) 30%, rgba(212, 20, 26, 0.35) 65%, rgba(212, 20, 26, 0) 100%), linear-gradient(180deg, #393c44 0%, #22242a 50%, #0a0a0d 100%);
 }
 .coach__photo--light {
   background: radial-gradient(ellipse 34% 30% at 50% 66%, rgba(45, 28, 34, 0.58) 0%, rgba(45, 28, 34, 0) 100%), radial-gradient(ellipse 45% 30% at 54% 36%, rgba(200, 110, 122, 0.65) 0%, rgba(200, 110, 122, 0) 100%), radial-gradient(ellipse 60% 42% at 50% 78%, rgba(95, 100, 116, 0.7) 0%, rgba(95, 100, 116, 0) 100%), linear-gradient(180deg, #edeff4 0%, #d5d8e1 50%, #bfc3d0 100%);
@@ -630,7 +630,7 @@ body {
   margin-top: 4px;
   font-size: 14px;
   line-height: 20px;
-  color: #777a82;
+  color: #6E7174;
 }
 .coach .nowrap {
   white-space: nowrap;
@@ -663,11 +663,10 @@ body {
 }
 .hero__media {
   position: relative;
-  width: 64%;
+  width: 100%;
+  height: 40%;
   height: 300px;
   margin-left: auto;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000000 14%);
-  mask-image: linear-gradient(90deg, transparent 0, #000000 14%);
 }
 @media (min-width: 900px) {
   .hero__media {
@@ -683,7 +682,7 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: left top;
+  object-position: center;
 }
 .hero__body {
   position: relative;
@@ -755,8 +754,8 @@ body {
   min-height: 280px;
   padding: 24px;
   border-radius: 32px;
-  background: radial-gradient(ellipse 38% 46% at 70% 39%, #9c1a20 0%, rgba(156, 26, 32, 0.78) 30%, rgba(156, 26, 32, 0.35) 65%, rgba(156, 26, 32, 0) 100%), linear-gradient(180deg, #393c44 0%, #22242a 50%, #0a0a0d 100%);
-  color: #ffffff;
+  background: radial-gradient(ellipse 38% 46% at 70% 39%, #D4141A 0%, rgba(212, 20, 26, 0.78) 30%, rgba(212, 20, 26, 0.35) 65%, rgba(212, 20, 26, 0) 100%), linear-gradient(180deg, #393c44 0%, #22242a 50%, #0a0a0d 100%);
+  color: #FFFFFF;
   font-size: 28px;
   line-height: 34px;
   font-weight: 500;
@@ -816,20 +815,20 @@ body {
   margin-top: 4px;
   font-size: 14px;
   line-height: 20px;
-  color: #777a82;
+  color: #6E7174;
 }
 .stat--gray {
-  background: #e7e5e5;
+  background: #E7E5E5;
 }
 .stat--light {
   background: #fcfcfc;
 }
 .stat--dark {
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 .stat--dark .stat__label {
-  color: rgba(255, 255, 255, 0.6);
+  color: #D5D8E0;
 }
 
 .features {
@@ -848,7 +847,7 @@ body {
 .features__item {
   padding-top: 24px;
   padding-bottom: 30px;
-  border-top: 1px solid #e7e5e5;
+  border-top: 1px solid #E7E5E5;
 }
 @media (min-width: 900px) {
   .features__item {
@@ -861,7 +860,7 @@ body {
 .features__num {
   font-size: 14px;
   line-height: 20px;
-  color: #777a82;
+  color: #6E7174;
 }
 .features__title {
   margin-top: 10px;
@@ -873,7 +872,7 @@ body {
   margin-top: 8px;
   font-size: 14px;
   line-height: 20px;
-  color: #777a82;
+  color: #6E7174;
 }
 
 .contacts {
@@ -898,7 +897,7 @@ body {
   padding: 24px;
   border-radius: 32px;
   background: #232323;
-  color: #ffffff;
+  color: #FFFFFF;
 }
 @media (min-width: 640px) {
   .contacts__card {
@@ -913,7 +912,7 @@ body {
 .contacts__label {
   font-size: 14px;
   line-height: 20px;
-  color: rgba(255, 255, 255, 0.6);
+  color: #D5D8E0;
 }
 .contacts__value {
   display: block;

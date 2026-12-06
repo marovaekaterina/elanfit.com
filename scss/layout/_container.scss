@@ -1,7 +1,7 @@
 @use '../abstracts/variables' as *;
 @use '../abstracts/mixins' as *;
 
-// layout/_container.scss — контейнер и отступы страниц
+// layout/_container.scss - контейнер и отступы страниц
 
 // Контейнер: 1280px контента при ширине экрана 1440px
 .container {
@@ -32,7 +32,6 @@
     padding-top: $section-space;
   }
 
-  // Страница «О клубе»: в макете отступы чуть другие
   &--about {
     @include respond(md) {
       padding-top: 60px;

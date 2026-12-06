@@ -1,8 +1,6 @@
 @use '../abstracts/variables' as *;
 @use '../abstracts/mixins' as *;
 
-// pages/_home.scss — первый экран главной
-// Телефон/планшет: фото сверху, текст под ним. Десктоп (md): фото справа, текст слева.
 .hero {
   position: relative;
   overflow: hidden;
@@ -13,14 +11,12 @@
     min-height: $hero-height;
   }
 
-  // Фото справа; слева плавно растворяется в фон страницы
   &__media {
     position: relative;
-    width: 64%;
+    width: 100%; 
+    height: 40%;
     height: $hero-media-height-mobile;
     margin-left: auto;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, $color-black 14%);
-    mask-image: linear-gradient(90deg, transparent 0, $color-black 14%);
 
     @include respond(md) {
       position: absolute;
@@ -35,7 +31,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: left top;
+      object-position: center;
     }
   }
 

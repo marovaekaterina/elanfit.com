@@ -1,19 +1,12 @@
-// ==========================================================
-// Elanfit — скрипты сайта.
-// Подключается в конце каждой страницы:  <script src="js/main.js" defer></script>
-// Новую функциональность добавляй отдельной функцией ниже
-// и вызывай её внутри init().
-// ==========================================================
-
-// --- Год в подвале ---
+// год в подвале
 function initYear() {
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = new Date().getFullYear();
   });
 }
 
-// --- Кнопка «Показать ещё» на странице тренеров ---
-// Скрытые карточки помечены атрибутом hidden. По клику показываем следующие 4.
+// Кнопка «Показать ещё» на странице тренеров
+// Скрытые карточки помечены атрибутом hidden. По клику показываются следующие 4.
 function initLoadMore() {
   var button = document.querySelector('[data-load-more]');
   var list = document.querySelector('[data-load-more-list]');
@@ -45,14 +38,10 @@ function initYear() {
 
 
 
-// Для будущих новых функций
-
-// --- Сюда добавлять новые функции, например:
-// function initSlider() { ... }
-// function initModal() { ... }
+// сюда добавлять новые функции
 
 
-// --- Яндекс Карта ---
+// Яндекс Карта
 function initMap() {
   var mapEl = document.getElementById('map');
   if (!mapEl || typeof ymaps === 'undefined') return; // нет блока или API не загрузился
@@ -66,7 +55,7 @@ function initMap() {
       controls: ['zoomControl']
     });
 
-    map.behaviors.disable('scrollZoom'); // колесо мыши не масштабирует карту
+    map.behaviors.disable('scrollZoom');
 
     map.geoObjects.add(new ymaps.Placemark(coords, {
       balloonContent: 'г. Владимир, ул. Кирова, 27/2'
@@ -78,8 +67,6 @@ function init() {
   initYear();
   initLoadMore();
   initMap();
-  // initSlider();
-  // initModal();
 }
 
 init();
