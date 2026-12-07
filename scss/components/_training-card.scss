@@ -3,9 +3,13 @@
 
 // components/_training-card.scss
 
-// ---------- Сетка карточек направлений ----------
-// Телефон: 1 колонка · планшет: 2 колонки · десктоп: 6 колонок
-// (большая карточка занимает 4, обычная — 2)
+// Сетка карточек направлений
+// Телефон: 1 колонка
+// планшет: 2 колонки
+// десктоп: 6 колонок
+
+// (большая карточка занимает 4, обычная - 2)
+
 .trainings {
   display: grid;
   grid-template-columns: 1fr;
@@ -20,7 +24,7 @@
 
   @include respond(md) {
     grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: $card-height-lg $card-height-md; // первая строка выше второй, как в макете
+    grid-template-rows: $card-height-lg $card-height-md;
     grid-auto-rows: auto;
     gap: 20px $grid-gap;
   }
@@ -42,7 +46,7 @@
   }
 }
 
-// ---------- Карточка направления ----------
+// Карточка направления
 .tcard {
   position: relative;
   display: flex;
@@ -108,7 +112,7 @@
     transform: translate(2px, -2px);
   }
 
-  // --- Варианты оформления ---
+  // Варианты оформления
   // тёмная с красным свечением
   &--glow {
     @include glow(70%, 39%, 40%, 46%);

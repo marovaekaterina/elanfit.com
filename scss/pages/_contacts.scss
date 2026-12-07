@@ -1,7 +1,7 @@
 @use '../abstracts/variables' as *;
 @use '../abstracts/mixins' as *;
 
-// pages/_contacts.scss — тёмная карточка с контактами + карта
+// тёмная карточка с контактами + карта
 .contacts {
   display: grid;
   grid-template-columns: 1fr;

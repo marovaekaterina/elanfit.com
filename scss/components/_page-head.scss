@@ -1,7 +1,6 @@
 @use '../abstracts/variables' as *;
 @use '../abstracts/mixins' as *;
 
-// components/_page-head.scss
 // Заголовок раздела: слева название, справа короткое пояснение
 .page-head {
   display: flex;
@@ -12,13 +11,12 @@
 
   @include respond(sm) {
     flex-direction: row;
-    align-items: flex-end; // пояснение выровнено по низу заголовка, как в макете
+    align-items: flex-end;
     justify-content: space-between;
     gap: 32px;
     margin-bottom: 56px;
   }
 
-  // Вариант с меньшим отступом (страница «Тренировки»)
   &--tight {
     @include respond(sm) {
       margin-bottom: 40px;
